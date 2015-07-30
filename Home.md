@@ -17,14 +17,14 @@
 
 Once you have everything installed, download the pyBioSig package and uncompress it in any folder you desire. 
 
-= Running pyBioSig =
+## Running pyBioSig
 Access the folder you uncompressed pyBioSig and type:
 
-{{{python BioSig_interface.py}}}, in order to use it via the graphical interface
+_python BioSig_interface.py_, in order to use it via the graphical interface
 
 or
 
-{{{python script_name.py}}} in order to use it via python scripts
+_python script_name.py_ in order to use it via python scripts
 
 An example of how to write a python script for pyBioSig can be found at _example_biosig_script.py_
 
